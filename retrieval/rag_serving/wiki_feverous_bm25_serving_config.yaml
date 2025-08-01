@@ -1,0 +1,16 @@
+# ------------------------------------------------Environment Settings------------------------------------------------#
+gpu_id: "0"
+
+# -------------------------------------------------Retrieval Settings------------------------------------------------#
+# If set the name, the model path will be find in global paths
+# retrieval_method: "intfloat/e5-base-v2"  # name or path of the retrieval model. 
+# retrieval_method: "intfloat/multilingual-e5-small"
+retrieval_method: "bm25"
+bm25_backend: "pyserini"
+# model2pooling: "cls"
+index_path: ""
+faiss_gpu: True # whether use gpu to hold index
+use_reranker: True
+corpus_path: ""  # path to corpus in '.jsonl' format that store the documents
+rerank_model_path: BAAI/bge-reranker-v2-m3
+rerank_topk: 5
